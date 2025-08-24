@@ -1,0 +1,44 @@
+# Byte-compiled / cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+env/
+venv/
+
+# Git
+.git/
+.gitignore
+
+# Notebooks
+*.ipynb
+.ipynb_checkpoints/
+
+# OS / IDE junk
+.DS_Store
+Thumbs.db
+
+# Data folders (large, not needed in container)
+datasets/
+data/
+images/
+videos/
+
+# Training outputs - keep only model_final.pth
+out/*
+!out/model_final.pth
+
+# Logs and checkpoints
+*.log
+*.pth
+!out/model_final.pth
+events.out.tfevents.*
+metrics.json
+last_checkpoint
+
+# Docs / extras (optional)
+docs/
+tests/

@@ -1,0 +1,20 @@
+# Core ML + CV packages
+# (heavy packages therefore ignored here since they are installed in 'Dockerfile')
+# torch==2.8.0+cu126
+# torchvision==0.23.0+cu126
+# torchaudio==2.1.0+cu118
+# -f https://download.pytorch.org/whl/torch_stable.html
+# detectron2 @ git+https://github.com/facebookresearch/detectron2.git
+
+# Common scientific packages
+numpy
+opencv-python-headless
+matplotlib
+pyyaml
+tqdm
+
+# FastAPI + API dependencies
+fastapi
+uvicorn
+pydantic
+python-multipart

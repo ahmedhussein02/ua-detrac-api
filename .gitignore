@@ -27,5 +27,12 @@ datasets/
 data/
 images/
 videos/
-out/*
-!out/model_final.pth
+out/
+
+# Models (large files, use Git LFS or external storage instead)
+*.pth
+*.pt
+
+# Video outputs
+*.avi
+*.mp4

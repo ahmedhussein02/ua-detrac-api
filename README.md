@@ -1,14 +1,9 @@
-# UA-DETRAC Object Detection API
+# UA-DETRAC Object Detection & Classification API
 
 ## Overview
 
-This project is a deep learning-powered object detection API built using **FastAPI** and **Detectron2**.  
-It provides real-time inference for *images and video*, detecting and classifying objects of these classes:
-
-- Car  
-- Van  
-- Bus  
-- Others  
+This project is a Deep Learning project built using **FastAPI** and **Detectron2**.  
+It provides inference for *images and video*, detecting and classifying objects of these 4 classes: [Car, Van, Bus, Other]
 
 The system is designed for computer vision applications, leveraging a pre-trained **Faster R-CNN model** fine-tuned on the **UA-DETRAC** dataset.
 
@@ -78,12 +73,6 @@ Output: Locally saved annotated frames with bounding boxes
 ```bash
 pip install fastapi uvicorn opencv-python torch detectron2 numpy
 ```
-```bash
-pip install fastapi uvicorn opencv-python torch detectron2 numpy
-```
-```bash
-pip install fastapi uvicorn opencv-python torch detectron2 numpy
-```
 ### 2. Run the server
 ```bash
 uvicorn app:app --reload
@@ -99,13 +88,13 @@ http://127.0.0.1:8000/docs
 - Add more object classes
 - Improve model accuracy
 - Stream real-time video detection
-- Add authentication & rate limiting
-- Deploy on cloud (AWS / Azure / GCP)
+- Add rate limiting
+- Deploy on cloud (Azure / AWS)
 
 ---
 
 ## Author
-### Ahmed Hussein
-	•	Portfolio: https://www.ahmed-hussein.com
-	•	LinkedIn: https://www.linkedin.com/in/ahmedhussein02/
-	•	Email: ahmedhussein.root@gmail.com
+### ⭐️ Ahmed Hussein
+- [Portfolio](https://www.ahmed-hussein.com)
+- [LinkedIn](https://www.linkedin.com/in/ahmedhussein02/)
+- [Email](mailto:ahmedhussein.root@gmail.com)
